@@ -72,9 +72,9 @@
     </v1.6>
     <v1.7>
       <li>
-        <packageId>worldleader.hugslib</packageId>
-        <displayName>HugsLib - 1.7 Waylith Fix (Continued)</displayName>
-        <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=3844683842</steamWorkshopUrl>
+        <packageId>UnlimitedHugs.HugsLib</packageId>
+        <displayName>HugsLib (1.7 Unofficial)</displayName>
+        <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=3851066256</steamWorkshopUrl>
       </li>
     </v1.7>
   </modDependenciesByVersion>
@@ -144,7 +144,7 @@ All settings can be configured while playing:
 [/list] 
 
 [url=https://steamcommunity.com/sharedfiles/filedetails/changelog/2042689053][img]https://img.shields.io/github/v/release/emipa606/ColdDesertNights?label=latest%20version&amp;style=plastic&amp;color=9f1111&amp;labelColor=black[/img][/url] | biome, seasons</description>
-  <modVersion IgnoreIfNoMatchingField="True">1.7.1</modVersion>
+  <modVersion IgnoreIfNoMatchingField="True">1.7.2</modVersion>
   <loadAfterByVersion>
     <v1.1>
       <li>UnlimitedHugs.HugsLib</li>
@@ -165,7 +165,7 @@ All settings can be configured while playing:
       <li>UnlimitedHugs.HugsLib</li>
     </v1.6>
     <v1.7>
-      <li>worldleader.hugslib</li>
+      <li>UnlimitedHugs.HugsLib</li>
     </v1.7>
   </loadAfterByVersion>
 </ModMetaData>

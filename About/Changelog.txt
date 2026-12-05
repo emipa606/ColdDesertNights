@@ -1,5 +1,8 @@
 # Changelog for ColdDesertNights
 
+1.7.2 - Updated dependency: worldleader.hugslib -> HugsLib (1.7 Unofficial)
+
+
 1.7.1 - Updated dependency: UnlimitedHugs.HugsLib -> HugsLib - 1.7 Waylith Fix (Continued)
 
 
